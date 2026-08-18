@@ -3,7 +3,7 @@ Olá! Eu sou **Nádia Lopes**, Desenvolvedora Front-End & UI/UX Design. 💻🎨
 Gosto de transformar ideias em interfaces modernas, funcionais e responsivas, unindo **desenvolvimento web** e **design** para criar experiências digitais cada vez melhores.
 
 
-🧑‍💻 **Tecnologias que utilizo:** <br>
+💻 **Tecnologias que utilizo:** <br>
 <br>
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
